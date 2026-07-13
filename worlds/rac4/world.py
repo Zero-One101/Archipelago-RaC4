@@ -1,4 +1,5 @@
 from worlds.AutoWorld import World
+from worlds.rac4.constants.options import OptionConstants
 
 class RaC4World(World):
     """
@@ -6,4 +7,4 @@ class RaC4World(World):
     Fight in a series of deadly battles and try to escape your captors!
     """
 
-    game = "Ratchet: Deadlocked"
+    game = OptionConstants.GAME_TITLE
