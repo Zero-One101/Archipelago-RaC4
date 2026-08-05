@@ -1,0 +1,3 @@
+[submodule "worlds/rac4/pcsx2_interface"]
+	path = worlds/rac4/pcsx2_interface
+	url = https://github.com/evilwb/pypine
